@@ -1,3 +1,5 @@
+In this guide, you'll learn how to set up the simplest possible homebridge-mcuiot device: a combined temperature/humidity sensor.
+
 ## Prerecs
 * At least one [ESP8266 microcontroller](https://www.aliexpress.com/item/Update-Industry-4-0-New-esp8266-NodeMCU-v2-Lua-WIFI-networking-development-kit-board-based-on/32358722888.html)
 * At least one [Temperature and humidity sensors](https://www.aliexpress.com/item/High-Precision-AM2302-DHT22-Digital-Temperature-Humidity-Sensor-Module-For-Uno-R3/32292594513.html)
@@ -9,7 +11,7 @@
 
 ## Step-by-step instructions
 
-1. Your kit should come with four parts:
+1. You will need at least four parts:
     ![](https://workingpaper.co/images/nodemcu-bkc/1.jpg)
     1. NodeMCU Microcontroller
     2. AM2302 (DHT22) Temperature/Humidity Sensor
@@ -17,14 +19,14 @@
     4. Micro USB cable
 2. Putting software on the Microcontroller (please be sure you've already downloaded everything in the [Prerecs](#prerecs) section above)
     1. First, we'll install the [Silicon Labs drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for your system
-    2. Next, we'll use the  the [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher/releases) to load the [firmware](nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) onto the microcontroller
-        - Connect your microcontroler to your laptop with the included USB cable.
+    2. Next, we'll use the  the [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher/releases) to load the [firmware](https://workingpaper.co/nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) onto the microcontroller
+        - Connect your microcontroler to your laptop with the micro-USB cable.
         ![](https://workingpaper.co/images/nodemcu-bkc/2.jpg)
         - Open PyFlasher, select the select the correct serial port from the list, and pick the correct connection speed and type.  The ones in the screenshot seem to work well for these devices, but your milage may vary... Be sure to try things if they don't work for you.
         - Select the firmware to load, choose erase flash, and then click the big 'Flash NodeMCU' Button!
         ![](https://workingpaper.co/images/nodemcu-bkc/pyflasher.png)
 3. Now that we have NodeMCU on your microcontroller, we need to install the software to read from the sensor and publish the data over HTTP.  For this project, we're using [homebridge-mcuiot](https://github.com/NorthernMan54/homebridge-mcuiot/tree/master/nodemcu/lua).  We'll use the [ESPlorer](https://esp8266.ru/esplorer/) to actually "install" the software on the microcontroller.
-    1. After downloading all the files in the `lua` folder, we need to edit a two of them.
+    1. After downloading all the files in the `lua` folder, we need to edit two of them.
     ![](https://workingpaper.co/images/nodemcu-bkc/lua.png)
         - First, we'll add the correct WiFi information to the `passwords_sample.lua` file.  Note the file has blanks for two WiFi networks.  Delete the second one.  After you're finished, rename the file `passwords.lua`.
         ![](https://workingpaper.co/images/nodemcu-bkc/passwords.png)
@@ -45,7 +47,7 @@
     If the test is successful, ESPlorer will display the connected WiFi network and the device's IP address.
     ![](https://workingpaper.co/images/nodemcu-bkc/esplorer-test-running.png)
 4. Next, we'll attach our sensor to the microcontroller.
-    1. Close ESplorer and unplug your microcontroller from your laptop.
+    1. Close ESplorer and unplug your microcontroller from your computer.
     2. Attach your pin cables to the `3V3`, `GND`, and `D5` pins.  They're all next to one another.
     ![](https://workingpaper.co/images/nodemcu-bkc/4.jpg)
     3. Using the colors of your pin cables as your guide, make the following connections on your AM2302 sensor module:
