@@ -2,7 +2,7 @@ In this guide, you'll learn how to set up the simplest possible homebridge-mcuio
 
 ## Prerecs
 * At least one [ESP8266 microcontroller](https://www.aliexpress.com/item/Update-Industry-4-0-New-esp8266-NodeMCU-v2-Lua-WIFI-networking-development-kit-board-based-on/32358722888.html)
-* At least one [Temperature and humidity sensors](https://www.aliexpress.com/item/High-Precision-AM2302-DHT22-Digital-Temperature-Humidity-Sensor-Module-For-Uno-R3/32292594513.html)
+* At least one combined [Temperature and humidity sensor](https://www.aliexpress.com/item/High-Precision-AM2302-DHT22-Digital-Temperature-Humidity-Sensor-Module-For-Uno-R3/32292594513.html)
 * [ESP8266 Serial Drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) from [Silicon Labs](silabs.com) 
 * [ESP8266 Firmware](nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) (This is pre-compiled this for you and is hosted in this repo... but if you want to build your own, it's easy, and you can do so [here](https://nodemcu-build.com), just be sure to include the needed modules including wifi, your sensor type, etc.)
 * [ESPlorer](https://esp8266.ru/esplorer/) (requires java)
