@@ -19,7 +19,7 @@ In this guide, you'll learn how to set up the simplest possible homebridge-mcuio
     4. Micro USB cable
 2. Putting software on the Microcontroller (please be sure you've already downloaded everything in the [Prerecs](#prerecs) section above)
     1. First, we'll install the [Silicon Labs drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) for your system
-    2. Next, we'll use the  the [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher/releases) to load the [firmware](https://github.com/NorthernMan54/homebridge-mcuiot.wiki.git/nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) onto the microcontroller
+    2. Next, we'll use the  the [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher/releases) to load the [firmware](https://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) onto the microcontroller
         - Connect your microcontroler to your laptop with the micro-USB cable.
         ![](https://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/2.jpg)
         - Open PyFlasher, select the select the correct serial port from the list, and pick the correct connection speed and type.  The ones in the screenshot seem to work well for these devices, but your milage may vary... Be sure to try things if they don't work for you.
