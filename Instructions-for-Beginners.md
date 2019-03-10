@@ -4,7 +4,7 @@ In this guide, you'll learn how to set up the simplest possible homebridge-mcuio
 * At least one [ESP8266 microcontroller](https://www.aliexpress.com/item/Update-Industry-4-0-New-esp8266-NodeMCU-v2-Lua-WIFI-networking-development-kit-board-based-on/32358722888.html)
 * At least one combined [temperature and humidity sensor](https://www.aliexpress.com/item/High-Precision-AM2302-DHT22-Digital-Temperature-Humidity-Sensor-Module-For-Uno-R3/32292594513.html)
 * [ESP8266 Serial Drivers](https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers) from [Silicon Labs](silabs.com) 
-* [ESP8266 Firmware](nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) (This is pre-compiled this for you and is hosted in this repo... but if you want to build your own, it's easy, and you can do so [here](https://nodemcu-build.com), just be sure to include the needed modules including wifi, your sensor type, etc.)
+* [ESP8266 Firmware](https://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/nodemcu-master-15-modules-2019-01-06-01-35-33-float.bin) (This is pre-compiled this for you and is hosted in this repo... but if you want to build your own, it's easy, and you can do so [here](https://nodemcu-build.com), just be sure to include the needed modules including wifi, your sensor type, etc.)
 * [ESPlorer](https://esp8266.ru/esplorer/) (requires java)
 * [NodeMCU PyFlasher](https://github.com/marcelstoer/nodemcu-pyflasher/releases) (Mac and Windows available, if you're running linux, you can build it from source...)
 * Software for your NodeMCU device (in this case, [homebridge-mcuiot](https://github.com/NorthernMan54/homebridge-mcuiot/tree/master/nodemcu/lua) -- download all the Lua files, or clone the whole repo)
@@ -12,7 +12,7 @@ In this guide, you'll learn how to set up the simplest possible homebridge-mcuio
 ## Step-by-step instructions
 
 1. You will need at least four parts:
-    ![](https://workingpaper.co/images/nodemcu-bkc/1.jpg)
+    ![](ttps://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/1.jpg)
     1. NodeMCU Microcontroller
     2. AM2302 (DHT22) Temperature/Humidity Sensor
     3. Cables with pin adaptors
