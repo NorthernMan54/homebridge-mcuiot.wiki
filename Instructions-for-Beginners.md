@@ -12,7 +12,7 @@ In this guide, you'll learn how to set up the simplest possible homebridge-mcuio
 ## Step-by-step instructions
 
 1. You will need at least four parts:
-    ![](ttps://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/1.jpg)
+    ![](https://github.com/NorthernMan54/homebridge-mcuiot/blob/master/docs/1.jpg)
     1. NodeMCU Microcontroller
     2. AM2302 (DHT22) Temperature/Humidity Sensor
     3. Cables with pin adaptors
